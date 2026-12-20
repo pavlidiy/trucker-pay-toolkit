@@ -18,6 +18,8 @@ Every tool is a read-only calculation or lookup. Nothing is stored, and no accou
 }
 ```
 
+**MCP Registry:** listed as `io.github.pavlidiy/trucker-pay` in the official [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pavlidiy/trucker-pay) (metadata in [`server.json`](server.json)).
+
 Then ask things like "I get 28% of a $3,400 load with $420 fuel surcharge, what do I make?" or "Is 30% better than 62 cents a mile on a 1,150-mile load paying $2,600?".
 
 ## Tools

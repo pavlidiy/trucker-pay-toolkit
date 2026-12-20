@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pavlidiy/trucker-pay",
+  "title": "Trucker Pay Calculator",
+  "description": "Truck driver pay math: percentage, per mile, detention, settlement check, cost per mile, HOS limits.",
+  "version": "0.1.0",
+  "websiteUrl": "https://tdh.amplyfai1.com/en/",
+  "repository": {
+    "url": "https://github.com/pavlidiy/trucker-pay-toolkit",
+    "source": "github",
+    "subfolder": "packages/trucker-pay-mcp"
+  },
+  "icons": [
+    { "src": "https://tdh.amplyfai1.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
+    { "src": "https://tdh.amplyfai1.com/icon-128.png", "mimeType": "image/png", "sizes": ["128x128"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://tdh.amplyfai1.com/mcp" }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "trucker-pay-mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
