@@ -1,0 +1,29 @@
+# Publishes packages/trucker-pay to npm with trusted publishing (OIDC): no npm token is stored anywhere.
+# Each release is staged; a maintainer approves it on npmjs.com with 2FA before it goes live.
+name: publish
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - run: npm install -g npm@latest
+      - run: npm install
+      - run: npm test
+      - run: npm run check
+      - name: Stage trucker-pay on npm
+        working-directory: packages/trucker-pay
+        run: npm stage publish

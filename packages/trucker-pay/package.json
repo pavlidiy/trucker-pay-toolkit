@@ -5,17 +5,53 @@
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
-  "files": ["dist", "README.md"],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "test": "npm run build && node --test test/*.test.mjs"
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepack": "npm run build"
   },
-  "keywords": ["trucking", "truck driver", "owner operator", "freight", "pay calculator", "percentage pay", "cents per mile", "detention", "fuel surcharge", "settlement", "rate per mile", "deadhead"],
+  "keywords": [
+    "trucking",
+    "truck driver",
+    "owner operator",
+    "freight",
+    "pay calculator",
+    "percentage pay",
+    "cents per mile",
+    "detention",
+    "fuel surcharge",
+    "settlement",
+    "rate per mile",
+    "deadhead"
+  ],
   "author": "Truck Driver Helper team (Amplyfai One LLC)",
   "license": "MIT",
   "homepage": "https://github.com/pavlidiy/trucker-pay-toolkit#readme",
-  "repository": { "type": "git", "url": "git+https://github.com/pavlidiy/trucker-pay-toolkit.git", "directory": "packages/trucker-pay" },
-  "devDependencies": { "typescript": "^5.6.0" },
-  "engines": { "node": ">=18" }
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pavlidiy/trucker-pay-toolkit.git",
+    "directory": "packages/trucker-pay"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "bugs": {
+    "url": "https://github.com/pavlidiy/trucker-pay-toolkit/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
 }
