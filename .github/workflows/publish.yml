@@ -1,11 +1,19 @@
-# Publishes packages/trucker-pay to npm with trusted publishing (OIDC): no npm token is stored anywhere.
+# Stages a package from packages/ on npm with trusted publishing (OIDC): no npm token is stored anywhere.
 # Each release is staged; a maintainer approves it on npmjs.com with 2FA before it goes live.
+# Run it from the Actions tab (pick the package), or publish a GitHub release tagged <package>-v<version>,
+# e.g. trucker-pay-v0.1.2 or trucker-pay-mcp-v0.1.1.
 name: publish
 
 on:
   release:
     types: [published]
   workflow_dispatch:
+    inputs:
+      package:
+        description: Package to stage
+        type: choice
+        options: [trucker-pay, trucker-pay-mcp]
+        default: trucker-pay
 
 permissions:
   contents: read
@@ -20,10 +28,19 @@ jobs:
         with:
           node-version: 24
           registry-url: https://registry.npmjs.org
+      - name: Pick package
+        id: pkg
+        env:
+          INPUT: ${{ inputs.package }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          name="${INPUT:-${TAG%-v*}}"
+          case "$name" in trucker-pay|trucker-pay-mcp) ;; *) echo "Unknown package '$name'"; exit 1 ;; esac
+          echo "name=$name" >> "$GITHUB_OUTPUT"
       - run: npm install -g npm@latest
       - run: npm install
       - run: npm test
       - run: npm run check
-      - name: Stage trucker-pay on npm
-        working-directory: packages/trucker-pay
+      - name: Stage on npm
+        working-directory: packages/${{ steps.pkg.outputs.name }}
         run: npm stage publish

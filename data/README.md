@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | [hos-limits.json](hos-limits.json) | U.S. hours-of-service limits for property-carrying drivers | [FMCSA](https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations), 49 CFR 395 |
 | [accessorials.json](accessorials.json) | Definitions of common accessorials (no amounts) | Truck Driver Helper team |
-| [glossary.json](glossary.json) | 24 trucking pay terms in 11 languages | Truck Driver Helper team |
+| [glossary.json](glossary.json) | 24 trucking pay terms in 11 languages (`slug` + `[term, definition]` per language code) | Truck Driver Helper team |
 
 Licensed CC BY 4.0: credit "Truck Driver Helper (https://tdh.amplyfai1.com)".
 

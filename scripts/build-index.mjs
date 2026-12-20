@@ -70,6 +70,7 @@ const llms = [
   '',
   '## Code',
   `- [trucker-pay](${BLOB}/packages/trucker-pay): TypeScript library with every formula, zero dependencies`,
+  `- [trucker-pay-mcp](${BLOB}/packages/trucker-pay-mcp): MCP server with the same calculators for AI assistants (hosted at https://tdh.amplyfai1.com/mcp, or npx trucker-pay-mcp)`,
   '',
 ].join('\n');
 writeFileSync('llms.txt', llms);

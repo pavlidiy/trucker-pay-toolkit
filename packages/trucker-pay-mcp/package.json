@@ -1,0 +1,57 @@
+{
+  "name": "trucker-pay-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for truck driver pay: percentage pay, cents per mile, detention, rate per mile with deadhead, fuel surcharge, settlement check, owner-operator cost per mile, break-even rate, an 11-language trucking glossary and FMCSA hours-of-service limits.",
+  "mcpName": "io.github.pavlidiy/trucker-pay",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "trucker-pay-mcp": "dist/stdio.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "gen": "node scripts/gen-data.mjs",
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "keywords": ["mcp", "model-context-protocol", "mcp-server", "trucking", "truck driver", "owner operator", "freight", "pay calculator", "percentage pay", "cents per mile", "detention", "fuel surcharge", "hours of service", "ai-agents"],
+  "author": "Truck Driver Helper team (Amplyfai One LLC)",
+  "license": "MIT",
+  "homepage": "https://github.com/pavlidiy/trucker-pay-toolkit/tree/main/packages/trucker-pay-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/pavlidiy/trucker-pay-toolkit/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pavlidiy/trucker-pay-toolkit.git",
+    "directory": "packages/trucker-pay-mcp"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "trucker-pay": "^0.1.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

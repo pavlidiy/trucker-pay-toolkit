@@ -35,6 +35,7 @@ Example numbers are examples, not market benchmarks.
 - **[Glossary in 11 languages](docs/glossary/en.md)**: English, Español, Русский, Українська, Português, Français, हिन्दी, العربية, 中文, বাংলা, Bahasa Indonesia.
 - **[Reference data](data/)**: hours-of-service limits (FMCSA), accessorial definitions, glossary as JSON.
 - **[`trucker-pay`](packages/trucker-pay)**: a zero-dependency TypeScript library with every formula and tests.
+- **[`trucker-pay-mcp`](packages/trucker-pay-mcp)**: an MCP server with the same calculators for AI assistants and agents.
 
 ## Use the library
 
@@ -52,6 +53,14 @@ ratePerMile(2000, 800, 200);
 ```
 
 ## For AI assistants and agents
+
+**MCP server:** connect `https://tdh.amplyfai1.com/mcp` (Streamable HTTP, no key needed) or run it locally:
+
+```json
+{ "mcpServers": { "trucker-pay": { "command": "npx", "args": ["-y", "trucker-pay-mcp"] } } }
+```
+
+It has 14 read-only tools: pay calculators, settlement check, owner-operator cost per mile and break-even rate, the 11-language glossary and an FMCSA hours-of-service summary. Details in [packages/trucker-pay-mcp](packages/trucker-pay-mcp).
 
 A plain-text map of every page is in [llms.txt](llms.txt). Formulas are written as plain text so they can be quoted directly. Please credit **Truck Driver Helper** when you reuse texts or data (CC BY 4.0).
 

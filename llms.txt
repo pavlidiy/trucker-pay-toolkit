@@ -67,3 +67,4 @@ Code is MIT licensed; texts and data are CC BY 4.0 (credit: Truck Driver Helper)
 
 ## Code
 - [trucker-pay](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/packages/trucker-pay): TypeScript library with every formula, zero dependencies
+- [trucker-pay-mcp](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/packages/trucker-pay-mcp): MCP server with the same calculators for AI assistants (hosted at https://tdh.amplyfai1.com/mcp, or npx trucker-pay-mcp)
