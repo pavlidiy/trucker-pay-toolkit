@@ -1,10 +1,11 @@
 {
   "name": "trucker-pay",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Truck driver and owner-operator pay formulas: percentage pay, cents per mile, detention, rate per mile with deadhead, fuel surcharge, settlement check, cost per mile, break-even rate.",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "sideEffects": false,
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -13,7 +14,8 @@
   },
   "files": [
     "dist",
-    "README.md"
+    "README.md",
+    "CHANGELOG.md"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
