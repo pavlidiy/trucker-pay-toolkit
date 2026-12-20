@@ -1,0 +1,20 @@
+{
+  "title": "U.S. hours-of-service limits for property-carrying CMV drivers (summary)",
+  "authority": "FMCSA, 49 CFR Part 395",
+  "sources": [
+    "https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations",
+    "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/section-395.3"
+  ],
+  "checked": "2026-12-20",
+  "note": "Summary for quick reference. The regulation is the authority. Not legal advice.",
+  "rules": [
+    { "id": "driving-limit", "hours": 11, "rule": "May drive up to 11 hours after 10 consecutive hours off duty." },
+    { "id": "duty-window", "hours": 14, "rule": "May not drive beyond the 14th consecutive hour after coming on duty, following 10 consecutive hours off duty. Off-duty time does not extend the window." },
+    { "id": "rest-break", "hours": 0.5, "afterDrivingHours": 8, "rule": "A 30-minute break is required after 8 cumulative hours of driving without at least a 30-minute interruption. Any non-driving status counts." },
+    { "id": "weekly-limit", "hours": [60, 70], "days": [7, 8], "rule": "May not drive after 60 hours on duty in 7 consecutive days or 70 hours in 8 consecutive days." },
+    { "id": "restart", "hours": 34, "rule": "A 7/8-day period may restart after 34 or more consecutive hours off duty." },
+    { "id": "sleeper-berth-split", "minLongBerthHours": 7, "minShortHours": 2, "totalHours": 10, "rule": "The 10-hour off-duty period may be split: one period of at least 7 consecutive hours in the sleeper berth and another of at least 2 hours, together at least 10 hours. Neither counts against the 14-hour window when used together." },
+    { "id": "adverse-conditions", "extraHours": 2, "rule": "The 11-hour driving limit and the 14-hour window may be extended by up to 2 hours in adverse driving conditions." },
+    { "id": "short-haul", "airMiles": 150, "maxDutyHours": 14, "rule": "Short-haul exception: exempt from logs (395.8) and supporting documents (395.11) if the driver stays within 150 air-miles of the normal work reporting location and returns within 14 consecutive hours." }
+  ]
+}

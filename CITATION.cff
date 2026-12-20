@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these formulas, texts or data, please cite them as below."
+title: "trucker-pay-toolkit: open formulas and reference data for truck driver pay"
+type: software
+authors:
+  - name: "Truck Driver Helper team (Amplyfai One LLC)"
+    website: "https://tdh.amplyfai1.com/en/"
+repository-code: "https://github.com/pavlidiy/trucker-pay-toolkit"
+url: "https://tdh.amplyfai1.com/en/"
+license: MIT
+keywords:
+  - trucking
+  - truck driver pay
+  - owner-operator
+  - percentage pay
+  - cents per mile
+  - detention pay
+  - fuel surcharge
+  - freight
+date-released: "2026-12-20"
+version: "0.1.0"

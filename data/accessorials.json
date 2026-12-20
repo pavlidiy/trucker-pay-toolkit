@@ -1,0 +1,21 @@
+{
+  "title": "Common trucking accessorials (definitions)",
+  "note": "Definitions only. Amounts are set by each rate confirmation or contract, so none are listed here. What the driver receives depends on the carrier's pay policy.",
+  "license": "CC BY 4.0, Truck Driver Helper team",
+  "items": [
+    { "id": "detention", "name": "Detention", "unit": "per hour after free time", "definition": "Paid when a truck waits at a shipper or receiver longer than the free time in the rate confirmation (often 2 hours).", "guide": "docs/pay/detention-pay.md" },
+    { "id": "layover", "name": "Layover", "unit": "per day (usually per 24 hours)", "definition": "Paid when a driver is held overnight or longer because of the customer, for example a moved appointment.", "guide": "docs/pay/layover-pay.md" },
+    { "id": "tonu", "name": "TONU (Truck Ordered, Not Used)", "unit": "flat per canceled load", "definition": "Paid when a load is canceled after the truck was dispatched or arrived.", "guide": "docs/pay/tonu.md" },
+    { "id": "stop-off", "name": "Stop-off (extra stop)", "unit": "flat per extra stop", "definition": "Paid for each pickup or delivery beyond the first pickup and the final delivery.", "guide": "docs/pay/stop-pay.md" },
+    { "id": "lumper", "name": "Lumper fee", "unit": "reimbursed at cost", "definition": "Fee for third-party workers who unload (or load) the trailer; usually paid by the driver or carrier and reimbursed with a receipt.", "guide": null },
+    { "id": "tarp", "name": "Tarp pay", "unit": "flat per tarped load", "definition": "Paid to flatbed drivers for tarping a load; may vary by tarp type.", "guide": "docs/pay/tarp-pay.md" },
+    { "id": "driver-assist", "name": "Driver assist / driver unload", "unit": "flat or per hour", "definition": "Paid when the driver helps load or unload freight.", "guide": null },
+    { "id": "redelivery", "name": "Redelivery", "unit": "flat", "definition": "Paid when freight must be delivered again because the first attempt failed for the customer's reasons.", "guide": null },
+    { "id": "after-hours", "name": "After-hours / weekend delivery", "unit": "flat", "definition": "Extra charge for pickups or deliveries outside normal business hours.", "guide": null },
+    { "id": "pallet-exchange", "name": "Pallet exchange", "unit": "flat or per pallet", "definition": "Paid when the driver must swap empty pallets at the shipper or receiver.", "guide": null },
+    { "id": "scale", "name": "Scale ticket", "unit": "reimbursed at cost", "definition": "Reimbursement for weighing the loaded truck at a certified scale.", "guide": null },
+    { "id": "fuel-surcharge", "name": "Fuel surcharge (FSC)", "unit": "per mile or percent of line haul", "definition": "Pays for diesel above a base price; often calculated from a weekly average diesel price.", "guide": "docs/pay/fuel-surcharge.md" },
+    { "id": "hazmat", "name": "Hazmat pay", "unit": "flat or per mile", "definition": "Extra pay for hauling hazardous materials that require placards and endorsements.", "guide": null },
+    { "id": "border-crossing", "name": "Border crossing", "unit": "flat", "definition": "Extra pay for crossing the U.S.–Canada or U.S.–Mexico border, covering wait and paperwork.", "guide": null }
+  ]
+}

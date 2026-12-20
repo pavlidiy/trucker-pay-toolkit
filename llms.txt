@@ -1,0 +1,69 @@
+# trucker-pay-toolkit
+
+> Open formulas, worked examples, a code library and reference data for truck driver and owner-operator pay in the U.S. and Canada: percentage pay, cents per mile, per km, detention, layover, TONU, stop pay, deadhead, rate per mile, fuel surcharge, weekly pay, settlement checks, cost per mile, break-even rate and lease percentages. Maintained by the team behind Truck Driver Helper, a mobile app that does these calculations for every load.
+
+Code is MIT licensed; texts and data are CC BY 4.0 (credit: Truck Driver Helper). Numbers in examples are examples, not market benchmarks. Not legal, tax or financial advice.
+
+## App
+- Truck Driver Helper (iPhone, Android): calculates pay per load (percent, per mile or per km), keeps detention and other extras, checks settlements, 11 languages.
+- Website: https://tdh.amplyfai1.com/en/
+- App Store: https://apps.apple.com/app/id6758424243?ct=github-llms
+- Google Play: https://play.google.com/store/apps/details?id=science.AmplifAI.myapp&referrer=utm_source%3Dgithub%26utm_medium%3Dllms
+
+## Pay guides
+- [How to find your break-even rate as an owner-operator](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/break-even-rate.md): break-even rate for a load = your cost per mile × (loaded miles + deadhead miles).
+- [Cents per mile (CPM) pay: how to calculate it and compare it with percentage pay](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/cents-per-mile.md): CPM pay = paid miles × rate per mile.
+- [What deadhead really costs](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/deadhead.md): deadhead (empty miles) costs your cost per mile for every empty mile.
+- [How to calculate detention pay](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/detention-pay.md): detention pay = (hours at the facility − free hours) × hourly rate.
+- [Line haul vs fuel surcharge, and how fuel surcharge is calculated](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/fuel-surcharge.md): a load's rate has two main parts: line haul (pay for moving the freight) and fuel surcharge (FSC, pay for fuel above a base price).
+- [Layover pay](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/layover-pay.md): layover pay is a flat amount for each day (usually each 24 hours) a driver is held waiting for a load or a delivery appointment, beyond what the trip planned.
+- [Leased owner-operator percentages: 65% vs 75% vs 88%](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/lease-percentages.md): a higher percentage is not automatically better.
+- [Owner-operator cost per mile](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/owner-operator-cost-per-mile.md): cost per mile = fixed costs per week ÷ miles per week + variable costs per mile.
+- [Per kilometer pay (Canada and metric countries)](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/per-kilometer-pay.md): pay = paid kilometers × rate per kilometer.
+- [How to calculate percentage pay in trucking](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/percentage-pay.md): percentage pay = the amount your percent applies to × your percent.
+- [How to calculate rate per mile on a load (including deadhead)](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/rate-per-mile.md): rate per mile = load rate ÷ miles.
+- [How to check your trucking settlement](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/settlement-check.md): list what you expected for each load (from the rate con and your pay rule), list what the settlement paid, and compare line by line.
+- [Stop pay: how extra stops are paid](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/stop-pay.md): stop pay (stop-off pay) is a flat amount for each extra pickup or delivery beyond the first pickup and the final delivery.
+- [Tarp pay for flatbed drivers](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/tarp-pay.md): tarp pay is a flat amount per load for tarping, sometimes higher for heavier lumber or steel tarps.
+- [TONU: Truck Ordered, Not Used](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/tonu.md): TONU is a flat fee a broker or shipper pays when they cancel a load after the truck was dispatched or arrived.
+- [How to calculate weekly trucker pay](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/pay/weekly-pay.md): weekly gross = pay for every load delivered in the pay period + extras (detention, layover, stop pay, tarp pay).
+
+## Driver questions
+- [75% or 88% lease: which pays an owner-operator more?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/75-vs-88-percent-lease-which-is-better.md): whichever leaves more after the costs it puts on you.
+- [Are deadhead miles paid?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/are-deadhead-miles-paid.md): for company drivers it depends on the carrier: some pay empty miles at the same rate, some at a lower rate, some not at all.
+- [Do company drivers get detention pay?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/do-company-drivers-get-detention-pay.md): often yes, but not always and not the full amount.
+- [Does percentage pay include the fuel surcharge?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/does-percentage-pay-include-fuel-surcharge.md): only if your contract says so.
+- [Is hourly pay or mileage pay better for truck drivers?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/hourly-vs-mileage-pay-for-truck-drivers.md): compare them as hourly pay for the same week.
+- [How are extra stops paid in trucking?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/how-are-extra-stops-paid-in-trucking.md): with stop pay (stop-off pay): a flat amount for each pickup or delivery beyond the first pickup and the final delivery.
+- [How is detention pay calculated?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/how-is-detention-pay-calculated.md): detention = (time at the facility − free time) × hourly rate.
+- [How much will I make per week on cents per mile?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/how-much-do-i-make-per-week-on-cents-per-mile.md): weekly pay = paid miles per week × rate per mile, plus extras.
+- [How much will I make per week on percentage pay?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/how-much-do-i-make-per-week-on-percentage-pay.md): weekly pay = the line haul of every load delivered that week × your percent, plus extras.
+- [How much does a 25% driver make on a $3,000 load?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/how-much-does-a-25-percent-driver-make-on-a-3000-load.md): $750, if the $3,000 is line haul and your 25% applies to line haul.
+- [How do I calculate the fuel surcharge?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/how-to-calculate-fuel-surcharge.md): a common formula is (diesel price − base price) ÷ mpg, per mile.
+- [How do I calculate my cost per mile as an owner-operator?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/how-to-calculate-owner-operator-cost-per-mile.md): add up fixed costs per week and divide by all miles per week, then add variable costs per mile.
+- [How do I calculate rate per mile with deadhead?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/how-to-calculate-rate-per-mile-with-deadhead.md): divide the load rate by loaded miles + deadhead miles.
+- [How do I convert per-kilometer pay to per-mile pay?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/how-to-convert-per-km-pay-to-per-mile.md): multiply the per-km rate by 1.609344.
+- [How do I convert percentage pay to cents per mile?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/how-to-convert-percentage-pay-to-cents-per-mile.md): cents per mile = line haul × percent ÷ miles.
+- [What is the best way to keep track of my loads and pay?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/how-to-keep-track-of-loads-and-pay.md): record every load the day you deliver it: load number, rate or line haul, miles, extras and their times, then check each settlement against that list.
+- [How do I prove detention time?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/how-to-prove-detention-time.md): get your arrival and departure times written by the facility (on the bill of lading or a signed in/out sheet), report to dispatch or the broker before free time ends, and keep timestamped photos or GPS records as backup.
+- [Is 30% a good pay rate for a truck driver?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/is-30-percent-good-pay-for-a-truck-driver.md): it depends on what the 30% applies to and how much freight you haul.
+- [Is percentage pay based on the gross or on the line haul?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/is-percentage-pay-based-on-gross-or-line-haul.md): either; the contract decides.
+- [Is this load rate good?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/is-this-load-rate-good.md): a rate is good for you if the all-in rate per mile (rate ÷ loaded + deadhead miles) is above your cost per mile plus the profit you want, and the load ends somewhere you can reload.
+- [What is the difference between practical miles and HHG (short) miles?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/practical-miles-vs-hhg-miles.md): practical miles follow the route a truck would really take; Household Goods (HHG or "short") miles follow a shorter table route.
+- [What are the hours-of-service rules for truck drivers?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/what-are-the-hours-of-service-rules.md): for U.S.
+- [What deductions come out of a trucking settlement?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/what-deductions-come-out-of-a-trucking-settlement.md): for company drivers, mostly taxes and benefits plus any advances.
+- [What is a rate confirmation?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/what-is-a-rate-confirmation.md): a rate confirmation (rate con) is the broker's written agreement for one load: pickup and delivery details, the rate split into line haul, fuel surcharge and accessorials, and rules for detention, layover, TONU and stops.
+- [What is escrow for owner-operators?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/what-is-escrow-for-owner-operators.md): escrow is money a carrier holds back from a leased owner-operator's settlements, usually a fixed amount each week until a set balance is reached, to cover possible damages or unpaid charges.
+- [What is layover pay?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/what-is-layover-pay.md): layover pay is a flat amount per day (usually per 24 hours) when a driver is held waiting because of the customer, for example when a receiver moves the appointment to the next day.
+- [What is my break-even rate per mile?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/what-is-my-break-even-rate.md): your break-even rate is your all-in cost per mile, applied to every mile of the trip including deadhead.
+- [What is TONU in trucking?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/what-is-tonu-in-trucking.md): TONU means "Truck Ordered, Not Used".
+- [When does detention time start?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/when-does-detention-start.md): detention starts when free time ends, and free time usually starts at your appointment time or check-in, whichever the rate con names.
+- [Why is my trucking settlement lower than I expected?](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/docs/questions/why-is-my-trucking-settlement-lower-than-expected.md): the usual reasons are a load that missed the pay-period cut-off, a percent paid on line haul only, fewer paid miles than driven, extras (detention, layover, stop pay) never billed or not passed on, and deductions you did not expect.
+
+## Data
+- [Hours-of-service limits, JSON](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/data/hos-limits.json): FMCSA 49 CFR 395 summary
+- [Accessorials, JSON](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/data/accessorials.json): definitions of detention, layover, TONU, stop-off, lumper and more
+- [Glossary, JSON](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/data/glossary.json): 24 trucking pay terms in 11 languages
+
+## Code
+- [trucker-pay](https://github.com/pavlidiy/trucker-pay-toolkit/blob/main/packages/trucker-pay): TypeScript library with every formula, zero dependencies

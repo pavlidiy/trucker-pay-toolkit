@@ -1,0 +1,12 @@
+{
+  "name": "trucker-pay-toolkit",
+  "private": true,
+  "description": "Open formulas, worked examples and reference data for truck driver pay.",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "build:docs": "node scripts/build-glossary.mjs && node scripts/build-index.mjs && node scripts/app-links.mjs",
+    "check": "node scripts/guard.mjs && node scripts/app-links.mjs --check && node scripts/check-links.mjs",
+    "test": "npm test --workspaces"
+  },
+  "license": "MIT"
+}
