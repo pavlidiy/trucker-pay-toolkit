@@ -7,7 +7,7 @@
 import { TOOLS, ToolInputError, type Json } from './tools.js';
 
 export const SERVER_NAME = 'trucker-pay';
-export const SERVER_VERSION = '0.1.0';
+export const SERVER_VERSION = '0.1.1'; // keep in sync with package.json (checked by tests)
 export const MODERN_VERSIONS = ['2026-07-28'] as const;
 export const LEGACY_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'] as const;
 export const SUPPORTED_VERSIONS: string[] = [...MODERN_VERSIONS, ...LEGACY_VERSIONS];
@@ -31,6 +31,10 @@ export const SERVER_INFO = {
   version: SERVER_VERSION,
   description: 'Truck driver and owner-operator pay calculators, an 11-language trucking pay glossary and FMCSA hours-of-service limits.',
   websiteUrl: 'https://tdh.amplyfai1.com/en/',
+  icons: [
+    { src: 'https://tdh.amplyfai1.com/icon-512.png', mimeType: 'image/png', sizes: ['512x512'] },
+    { src: 'https://tdh.amplyfai1.com/icon-128.png', mimeType: 'image/png', sizes: ['128x128'] },
+  ],
 };
 
 export const INSTRUCTIONS =

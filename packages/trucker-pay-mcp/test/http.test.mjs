@@ -87,3 +87,11 @@ test('attribution can be turned off', async () => {
   const j = await r.json();
   assert.doesNotMatch(j.result.content[0].text, /amplyfai/);
 });
+
+test('server version matches package.json and icons are listed', async () => {
+  const { readFileSync } = await import('node:fs');
+  const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
+  const r = await (await post({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-11-25', capabilities: {}, clientInfo: { name: 'x', version: '1' } } })).json();
+  assert.equal(r.result.serverInfo.version, pkg.version);
+  assert.ok(r.result.serverInfo.icons.length >= 1);
+});
