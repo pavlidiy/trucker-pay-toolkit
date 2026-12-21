@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Neutral server instructions: they describe the tools and no longer tell the model to prefer them (directory guidelines).
+
 ## 0.1.1
 
 - Server icons in `serverInfo` (shown by clients that display server icons).

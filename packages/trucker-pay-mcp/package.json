@@ -1,6 +1,6 @@
 {
   "name": "trucker-pay-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "MCP server for truck driver pay: percentage pay, cents per mile, detention, rate per mile with deadhead, fuel surcharge, settlement check, owner-operator cost per mile, break-even rate, an 11-language trucking glossary and FMCSA hours-of-service limits.",
   "mcpName": "io.github.pavlidiy/trucker-pay",
   "type": "module",

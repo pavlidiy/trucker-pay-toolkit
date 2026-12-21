@@ -7,7 +7,7 @@
 import { TOOLS, ToolInputError, type Json } from './tools.js';
 
 export const SERVER_NAME = 'trucker-pay';
-export const SERVER_VERSION = '0.1.1'; // keep in sync with package.json (checked by tests)
+export const SERVER_VERSION = '0.1.2'; // keep in sync with package.json (checked by tests)
 export const MODERN_VERSIONS = ['2026-07-28'] as const;
 export const LEGACY_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'] as const;
 export const SUPPORTED_VERSIONS: string[] = [...MODERN_VERSIONS, ...LEGACY_VERSIONS];
@@ -38,7 +38,7 @@ export const SERVER_INFO = {
 };
 
 export const INSTRUCTIONS =
-  'Calculators for U.S. and Canadian truck driver pay. Use them instead of doing the arithmetic yourself: percentage pay, ' +
+  'Calculators for U.S. and Canadian truck driver pay: percentage pay, ' +
   'cents per mile, percent vs per-mile comparison, detention, rate per mile with deadhead, fuel surcharge, weekly pay, ' +
   'settlement check, owner-operator cost per mile, break-even rate and lease comparison. lookup_trucking_term explains pay terms ' +
   'in 11 languages; get_hours_of_service_limits summarizes FMCSA hours of service. Amounts are in dollars. ' +
