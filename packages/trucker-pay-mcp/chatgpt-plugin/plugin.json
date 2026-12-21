@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "truck-driver-helper",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Truck driver and owner-operator pay calculators: percentage and per-mile pay, detention, deadhead, fuel surcharge, settlement check, cost per mile, an 11-language trucking glossary and FMCSA hours-of-service limits.",
   "author": {
     "name": "Amplyfai One LLC",
@@ -32,7 +32,7 @@
         "shortDescription": "Trucker pay calculators",
         "longDescription": "Pay math for U.S. and Canadian truck drivers and owner-operators, with the formulas carriers and dispatchers actually use.\n\nAsk in plain words and get an exact answer with the numbers shown:\n- Percentage pay for a load, with or without fuel surcharge and accessorials\n- Cents per mile (or per km), and whether a percent or a per-mile offer pays more on a given load\n- Detention pay from arrival and departure times, free hours and billing increments\n- Rate per mile including deadhead, and a fuel surcharge from a diesel price, base price and MPG\n- A weekly total (loads, extras, deductions) and a settlement check that finds loads paid less than expected\n- Owner-operator cost per mile, break-even rate and a comparison of lease-on options\n- Miles and km conversions\n- Trucking pay terms (TONU, layover, deadhead, escrow and more) explained in 11 languages: English, Spanish, Russian, Ukrainian, Portuguese, French, Hindi, Arabic, Chinese, Bengali and Indonesian\n- A summary of FMCSA hours-of-service limits for property-carrying drivers\n\nWho it is for: company drivers, lease operators, owner-operators and dispatchers who want to check an offer, a paycheck or a settlement.\n\nLimitations: results are estimates from the numbers you give. Your contract, rate confirmation or settlement decides actual pay. It does not book loads, track trucks, file taxes or replace an ELD, and it is not tax, legal or financial advice. No account is needed and nothing you send is stored.\n\nThe formulas are open source (MIT): https://github.com/pavlidiy/trucker-pay-toolkit",
         "developerName": "Amplyfai One LLC",
-        "category": "Productivity",
+        "category": "Finance",
         "capabilities": [
           "Calculate percentage and per-mile pay for a load",
           "Compare a percent offer with a per-mile offer",
@@ -61,41 +61,31 @@
             {
               "description": "Percentage pay including the percent of the fuel surcharge",
               "prompt": "I'm paid 28% of the load, and I also get 28% of the fuel surcharge. Line haul is $3,400 and the fuel surcharge is $420. How much do I make on this load?",
-              "tools_triggered": [
-                "calculate_percentage_pay"
-              ],
+              "tools_triggered": "calculate_percentage_pay",
               "expected_behavior": "Calls calculate_percentage_pay with lineHaul 3400, fuelSurcharge 420, percent 28, percentOfFuelSurcharge true. Answers that the driver makes $1,069.60 (28% of $3,820.00)."
             },
             {
               "description": "Compare a percent offer with a per-mile offer on one load",
               "prompt": "A load pays $2,600 line haul for 1,150 miles. One carrier offers me 30% of the load, another 62 cents a mile. Which pays more on this load?",
-              "tools_triggered": [
-                "compare_percentage_and_mileage_pay"
-              ],
+              "tools_triggered": "compare_percentage_and_mileage_pay",
               "expected_behavior": "Calls compare_percentage_and_mileage_pay with lineHaul 2600, miles 1150, percent 30, ratePerMile 0.62. Answers that 30% pays $780.00 and 62 cents a mile pays $713.00, so the percent pays $67.00 more on this load (30% equals about $0.68 per mile)."
             },
             {
               "description": "Detention pay from arrival and departure times",
               "prompt": "I got to the shipper at 8:00 AM on March 2, 2026 and left at 1:45 PM. Detention is $50 an hour after 2 free hours, billed in quarter hours. How much detention should I get?",
-              "tools_triggered": [
-                "calculate_detention_pay"
-              ],
+              "tools_triggered": "calculate_detention_pay",
               "expected_behavior": "Calls calculate_detention_pay with arrival 2026-03-02T08:00, departure 2026-03-02T13:45, hourlyRate 50, freeHours 2, incrementHours 0.25. Answers $187.50 for 3.75 billable hours (5.75 hours on site)."
             },
             {
               "description": "Settlement check finds an underpaid load",
               "prompt": "My loads should have paid: L1 $750, L2 $1,020, L3 $640. My settlement shows L1 $750, L2 $980, L3 $640. Did they pay me right?",
-              "tools_triggered": [
-                "check_settlement"
-              ],
+              "tools_triggered": "check_settlement",
               "expected_behavior": "Calls check_settlement with the expected and paid amounts by load id. Answers that load L2 was paid $40.00 less than expected ($980.00 instead of $1,020.00) and the other loads match."
             },
             {
               "description": "Trucking term explained in Spanish",
               "prompt": "¿Qué significa TONU en el trucking? Explícamelo en español.",
-              "tools_triggered": [
-                "lookup_trucking_term"
-              ],
+              "tools_triggered": "lookup_trucking_term",
               "expected_behavior": "Calls lookup_trucking_term with term TONU and language es. Answers in Spanish that TONU (Truck Ordered, Not Used / camión pedido, no usado) is a flat payment when a load is canceled after the truck was dispatched or arrived."
             }
           ],
